@@ -1,0 +1,141 @@
+/* .features {
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+  width: 100%;
+}
+
+.featureSvg {
+  height: 200px;
+  width: 200px;
+} */
+
+
+.section {
+  padding: 80px 0;
+  background: linear-gradient(
+      135deg,
+      #0f0f1f 0%,
+      #1a1a36 40%,
+      #22224d 70%,
+      #2a2a72 100%
+    );
+  color: white;
+}
+
+.row {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  animation: fadeIn 1.5s ease-out;
+}
+
+.featureWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  padding: 35px 25px;
+  text-align: center;
+  width: 100%;
+
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  transition: 0.35s ease-out;
+  box-shadow: 0 4px 20px rgba(0, 0, 40, 0.35);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 35px rgba(0, 0, 80, 0.45);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+/* Icon area */
+.iconWrapper {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 16px;
+
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 8px 25px rgba(0, 150, 255, 0.35);
+}
+
+.icon {
+  width: 90%;
+  height: 90%;
+  fill: white;
+}
+
+/* Title */
+.title {
+  margin-top: 10px;
+  font-size: 1.6rem;
+  font-weight: 700;
+
+  background: linear-gradient(90deg, #fff, #dbeafe, #bfdbfe);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  animation: slideDown 1s ease-out;
+}
+
+/* Description text */
+.text {
+  margin-top: 15px;
+  opacity: 0.85;
+  font-size: 1.05rem;
+  line-height: 1.6;
+
+  animation: fadeUp 1.4s ease-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    padding: 28px 18px;
+  }
+
+  .title {
+    font-size: 1.4rem;
+  }
+
+  .text {
+    font-size: 1rem;
+  }
+
+  .iconWrapper {
+    width: 100px;
+    height: 100px;
+  }
+}
